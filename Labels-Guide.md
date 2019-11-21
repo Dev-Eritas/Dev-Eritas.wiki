@@ -1,0 +1,15 @@
+# Labels
+
+***
+
+**sprint1** : Todo lo que se relaciona al sprint 1
+
+**analisis** : Primera fase del ciclo de vida del desarrollo de software
+
+**interface** : Todo lo que tenga que ver con el UX del proyecto
+
+**primera parte** : Primer parcial de la materia, lo primero que sera evaluado
+
+**help wanted** : En esto el equipo se encuentra trancado y requiere la ayuda del docente para seguir avanzando
+
+**question** : Se requiere la respuesta una duda, teorica o practica
