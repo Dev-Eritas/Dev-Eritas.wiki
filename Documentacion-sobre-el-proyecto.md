@@ -30,4 +30,6 @@ El Ministerio de Culturas y Turismo fortalece la construcción de un Estado Plur
 
 # Metas sobre el producto
 
+## Servicio de actualizaciones tecnologicas y visuales para la pagina web "www.boliviatravel.com"
+
 https://imgur.com/a/aKZxkpL
