@@ -30,4 +30,4 @@ El Ministerio de Culturas y Turismo fortalece la construcción de un Estado Plur
 
 # Metas sobre el producto
 
-![Contrato](https://imgur.com/a/aKZxkpL)
+https://imgur.com/a/aKZxkpL
