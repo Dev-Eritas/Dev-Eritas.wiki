@@ -27,3 +27,7 @@ El Ministerio de Culturas y Turismo fortalece la construcción de un Estado Plur
 * Promocionar y fortalecer la oferta turística con identidad y enfoque pluricultural.  
 
 * Administrar una gestión pública plurinacional comprometida con los valores y principios establecidos en la Constitución Política del Estado.
+
+# Metas sobre el producto
+
+![Contrato](https://imgur.com/a/aKZxkpL)
