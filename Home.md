@@ -1,9 +1,12 @@
 ## **WELCOME TO THE DEV-ERITAS WIKI!**
 ![logo](http://www.upb.edu/sites/default/files/Marcas%20UPB-07.jpg)
 > Estudiantes:
-> Luz Mariana Carlo Huasco 
+> Luz Mariana Carlo Huasco
+ 
 > Martín Horacio Laguna Jordán
+
 > Camila Alejandra Loayza Banda
+
 > Sara Valeria Uriarte Popovich
 
 > Contenido del proyecto:
