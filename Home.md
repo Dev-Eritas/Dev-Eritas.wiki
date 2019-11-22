@@ -1,5 +1,5 @@
 ## **WELCOME TO THE DEV-ERITAS WIKI!**
-Contenido del proyecto:
+> Contenido del proyecto:
 ## Descripción del proyecto:
 * Introducción
 * Objetivo del proyecto
@@ -27,3 +27,9 @@ Contenido del proyecto:
 * Arquitectura de back-end
   - Diagrama
   - Tecnologías
+## Scrum:
+* Sprint 1
+  - Tareas Completadas
+* Sprint 2
+  - Tareas Completadas
+  - Tareas Arrastradas
