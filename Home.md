@@ -1,6 +1,7 @@
 ## **WELCOME TO THE DEV-ERITAS WIKI!**
 ![logo](http://www.upb.edu/sites/default/files/Marcas%20UPB-07.jpg)
 > Estudiantes:
+
 > Luz Mariana Carlo Huasco
  
 > Martín Horacio Laguna Jordán
