@@ -1,5 +1,5 @@
 ## **WELCOME TO THE DEV-ERITAS WIKI!**
-![logo](https://www.google.com/search?q=logo+upb+bolivia&sxsrf=ACYBGNSFEf2lLS94TKZ7pLupyEfEGYNsTw:1574394257923&source=lnms&tbm=isch&sa=X&ved=2ahUKEwib7OrT8_zlAhWm2FkKHc1XD1YQ_AUoAXoECAwQAw&biw=1242&bih=597#imgrc=4DaRc7dCmCRfIM:)
+![logo](http://www.upb.edu/sites/default/files/Marcas%20UPB-07.jpg)
 > Contenido del proyecto:
 ## Descripción del proyecto:
 * Documentación sobre el proyecto
