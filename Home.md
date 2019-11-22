@@ -9,7 +9,6 @@
 
 > Sara Valeria Uriarte Popovich
 
-> Contenido del proyecto:
 ## Descripción del proyecto:
 * Documentación sobre el proyecto
 * Introducción
