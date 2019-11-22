@@ -1,6 +1,7 @@
 ## **WELCOME TO THE DEV-ERITAS WIKI!**
 > Contenido del proyecto:
 ## Descripción del proyecto:
+* Documentación sobre el proyecto
 * Introducción
 * Objetivo del proyecto
 * Requerimientos Generales
