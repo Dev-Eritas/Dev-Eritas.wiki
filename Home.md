@@ -18,13 +18,12 @@
 * Usuarios
 ## Casos de Uso:
 * Introducción
-* Caso de Uso [Usuario 1]
-* Caso de Uso [Usuario 2]
-* Caso de Uso [Usuario N]
+* Caso de Uso [Cliente (sistema de autenticación)]
+* Caso de Uso [...]
 ## Mockups:
 * Introducción
 * Mockups [Caso de Uso 1]
-* Mockups [Caso de Uso 2]
+* Mockups [...]
 ## Arquitectura de Software:
 * Introducción
 * Arquitectura General
