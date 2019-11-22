@@ -21,13 +21,10 @@
 * Caso de Uso [Usuario 1]
 * Caso de Uso [Usuario 2]
 * Caso de Uso [Usuario N]
-* Caso de Uso [Flujo 1]
-* Caso de Uso [Flujo 2]
 ## Mockups:
 * Introducción
 * Mockups [Caso de Uso 1]
 * Mockups [Caso de Uso 2]
-* Mockups [Caso de Uso N]
 ## Arquitectura de Software:
 * Introducción
 * Arquitectura General
