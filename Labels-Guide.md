@@ -16,10 +16,10 @@
 
 **Poker Planning labels:** Desde el calificado como más sencillo hasta el más complicado (color coding: #56bca4)
 
-* xxs
-* xs
-* s
-* m
-* l
-* xl
-* xxl
+* size:XXS
+* size:XS
+* size:S
+* size:M
+* size:L
+* size:XL
+* size:XXL
