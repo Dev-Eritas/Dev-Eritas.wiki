@@ -1,6 +1,6 @@
-# Información sobre el cliente
+# Introducción
 
-## Ministerio de Culturas y Turismo
+## Descripción del cliente (Ministerio de Culturas y Turismo 🇧🇴)
 
 ### Misión
 
