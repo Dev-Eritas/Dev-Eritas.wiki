@@ -13,3 +13,13 @@
 **help wanted** : En esto el equipo se encuentra trancado y requiere la ayuda del docente para seguir avanzando
 
 **question** : Se requiere la respuesta una duda, teorica o practica
+
+**Poker Planning labels:** Desde el calificado como más sencillo hasta el más complicado (color coding: #56bca4)
+
+* xxs
+* xs
+* s
+* m
+* l
+* xl
+* xxl
