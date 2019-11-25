@@ -13,8 +13,16 @@
 ## Descripción del proyecto:
 * Documentación sobre el proyecto
 * Introducción
+* Descripción del cliente (Ministerio de Culturas y Turismo)
+  * Misión
+  * Visión
+  * Objetivos institucionales
 * Objetivo del proyecto
+  * Servicio de actualizaciones tecnologicas y visuales para la pagina web "www.boliviatravel.com"
+  * Adecuaciones
 * Requerimientos Generales
+  * Back-end
+  * Front-end
 * Usuarios
 ## Casos de Uso:
 1. Casos de uso por parte del Usuario
