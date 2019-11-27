@@ -8,7 +8,9 @@
 
 **analisis** : Primera fase del ciclo de vida del desarrollo de software
 
-**interface** : Todo lo que tenga que ver con el UX del proyecto
+**front-end** : Todo lo que tenga que ver con el UX del proyecto
+
+**back-end**: Todo lo que tenga que ver con el back-end del proyecto
 
 **primera parte** : Primer parcial de la materia, lo primero que sera evaluado
 
