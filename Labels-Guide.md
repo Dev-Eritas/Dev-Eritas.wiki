@@ -16,6 +16,8 @@
 
 **question** : Se requiere la respuesta una duda, teorica o practica
 
+**BD**: Todo lo relacionado con las base de datos
+
 **Poker Planning labels:** Desde el calificado como más sencillo hasta el más complicado (color coding: #56bca4)
 
 * size:XXS
