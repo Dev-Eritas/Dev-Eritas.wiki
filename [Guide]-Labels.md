@@ -6,6 +6,8 @@
 
 **sprint2** : Todo lo que se trabajó en el sprint 2
 
+**sprint3** : Todo lo que se trabajó en el sprint 3
+
 **analisis** : Primera fase del ciclo de vida del desarrollo de software
 
 **front-end** : Todo lo que tenga que ver con el UX del proyecto
