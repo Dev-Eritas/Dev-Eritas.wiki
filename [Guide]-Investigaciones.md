@@ -39,3 +39,9 @@ Laravel es un framework de código abierto para desarrollar aplicaciones y servi
 * Laravel cuenta con buena documentación y su comunidad es enorme
 
 Lo podemos usar para cualquier proyecto en PHP, cualquier cosa que se tenga pensado desarrollar se puede con Laravel. Ahorra mucho tiempo a la hora de desarrollar la aplicación. Laravel pone énfasis en la calidad del código, la facilidad de mantenimiento y escalabilidad, lo que permite realizar proyectos desde pequeños a grandes o muy grandes. Además permite y facilita el trabajo en equipo y promueve las mejores prácticas.
+
+## JHipster
+JHipster proporciona herramientas para generar un proyecto con una pila Java en el lado del servidor (usando Spring Boot) y un front-end web receptivo en el lado del cliente (con Angular y Bootstrap ). También puede crear una pila de microservicios con soporte para:
+* Netflix OSS 
+* Docker 
+* Kubernetes
