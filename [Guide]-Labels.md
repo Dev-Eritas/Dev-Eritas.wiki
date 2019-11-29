@@ -16,6 +16,8 @@
 
 **primera parte** : Primer parcial de la materia, lo primero que sera evaluado
 
+**segunda parte** : Segundo parcial de la materia
+
 **help wanted** : En esto el equipo se encuentra trancado y requiere la ayuda del docente para seguir avanzando
 
 **question** : Se requiere la respuesta una duda, teorica o practica
